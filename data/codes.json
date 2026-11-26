@@ -1,7 +1,17 @@
 {
   "demo": false,
-  "updatedAt": "2026-11-21T13:44:57Z",
+  "updatedAt": "2026-11-26T15:51:38Z",
   "codes": [
+    {
+      "id": "genshin-impact-azhgg7h2zqzs",
+      "code": "AZHGG7H2ZQZS",
+      "game": "genshin-impact",
+      "foundAt": "2026-11-26T15:51:34Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      }
+    },
     {
       "id": "zenless-zone-zero-levelup34",
       "code": "LEVELUP34",
