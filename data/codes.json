@@ -1,7 +1,18 @@
 {
   "demo": false,
-  "updatedAt": "2026-11-26T15:51:38Z",
+  "updatedAt": "2026-12-02T00:30:08Z",
   "codes": [
+    {
+      "id": "zenless-zone-zero-3bringer1202",
+      "code": "3BRINGER1202",
+      "game": "zenless-zone-zero",
+      "foundAt": "2026-12-02T00:30:05Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "120 Polychrome"
+    },
     {
       "id": "genshin-impact-azhgg7h2zqzs",
       "code": "AZHGG7H2ZQZS",
