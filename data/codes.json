@@ -1,7 +1,17 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-03T05:41:24Z",
+  "updatedAt": "2026-12-04T06:24:39Z",
   "codes": [
+    {
+      "id": "zenless-zone-zero-return2zzz",
+      "code": "RETURN2ZZZ",
+      "game": "zenless-zone-zero",
+      "foundAt": "2026-12-04T06:24:34Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      }
+    },
     {
       "id": "honkai-star-rail-7b4vu9ssyevt",
       "code": "7B4VU9SSYEVT",
