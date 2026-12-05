@@ -1,7 +1,62 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-04T06:24:39Z",
+  "updatedAt": "2026-12-05T14:45:00Z",
   "codes": [
+    {
+      "id": "genshin-impact-theworldsheloves",
+      "code": "THEWORLDSHELOVES",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-05T14:44:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "100 Primogem + 10 Mystic Enhancement Ore"
+    },
+    {
+      "id": "genshin-impact-theheadmaid",
+      "code": "THEHEADMAID",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-05T14:44:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "100 Primogem + 50000 Mora"
+    },
+    {
+      "id": "genshin-impact-cryoarchonafs",
+      "code": "CRYOARCHONAFS",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-05T14:44:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "100 Primogem + 5 Hero's Wit"
+    },
+    {
+      "id": "genshin-impact-bddxll2rkd9s",
+      "code": "BDDXLL2RKD9S",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-05T14:44:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "60 Primogem + 5 Adventurer's Experience"
+    },
+    {
+      "id": "genshin-impact-anastasya",
+      "code": "ANASTASYA",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-05T14:44:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "20000 Mora + 2 Hero's Wit + 2 Mystic Enhancement Ore"
+    },
     {
       "id": "zenless-zone-zero-return2zzz",
       "code": "RETURN2ZZZ",
@@ -10,7 +65,8 @@
       "source": {
         "name": "hoyo-codes",
         "url": "https://hoyo-codes.seria.moe/codes"
-      }
+      },
+      "reward": "60 Polychrome + 6,666 Denny"
     },
     {
       "id": "honkai-star-rail-7b4vu9ssyevt",
@@ -41,7 +97,8 @@
       "source": {
         "name": "hoyo-codes",
         "url": "https://hoyo-codes.seria.moe/codes"
-      }
+      },
+      "reward": "10000 Mora + 10 Adventurer's Experience + 5 Fine Enhancement Ore + 5 Stir-Fried Fish Noodles + 5 Jueyun Chili Chicken"
     },
     {
       "id": "zenless-zone-zero-levelup34",
@@ -2040,17 +2097,6 @@
         "url": "https://genshin-impact.fandom.com/api.php"
       },
       "reward": "30 Primogem + 10000 Mora + 3 Hero's Wit + 3 Mystic Enhancement Ore"
-    },
-    {
-      "id": "genshin-impact-gs70xrnwfb",
-      "code": "GS70XRNWFB",
-      "game": "genshin-impact",
-      "foundAt": "2026-08-10T12:00:00Z",
-      "source": {
-        "name": "Fandom Wiki",
-        "url": "https://genshin-impact.fandom.com/api.php"
-      },
-      "reward": "30000 Mora + 3 Hero's Wit + 5 Fine Enhancement Ore"
     },
     {
       "id": "wuthering-waves-theanswer",
