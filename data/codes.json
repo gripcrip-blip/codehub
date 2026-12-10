@@ -1,7 +1,18 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-05T14:45:00Z",
+  "updatedAt": "2026-12-10T21:27:22Z",
   "codes": [
+    {
+      "id": "genshin-impact-gs73xiabbb",
+      "code": "GS73XIABBB",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-10T21:27:19Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "30000 Mora + 3 Hero's Wit + 5 Mystic Enhancement Ore"
+    },
     {
       "id": "genshin-impact-theworldsheloves",
       "code": "THEWORLDSHELOVES",
@@ -2086,17 +2097,6 @@
         "url": "https://hoyo-codes.seria.moe/codes"
       },
       "reward": "60 Primogem + 5 Adventurer's Experience"
-    },
-    {
-      "id": "genshin-impact-balletcollab",
-      "code": "BALLETCOLLAB",
-      "game": "genshin-impact",
-      "foundAt": "2026-08-16T12:00:00Z",
-      "source": {
-        "name": "Fandom Wiki",
-        "url": "https://genshin-impact.fandom.com/api.php"
-      },
-      "reward": "30 Primogem + 10000 Mora + 3 Hero's Wit + 3 Mystic Enhancement Ore"
     },
     {
       "id": "wuthering-waves-theanswer",
