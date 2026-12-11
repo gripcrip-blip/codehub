@@ -1,7 +1,59 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-10T21:27:22Z",
+  "updatedAt": "2026-12-11T22:29:00Z",
   "codes": [
+    {
+      "id": "honkai-star-rail-redvelvetfr1",
+      "code": "REDVELVETFR1",
+      "game": "honkai-star-rail",
+      "foundAt": "2026-12-11T22:28:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "60 stellar jade"
+    },
+    {
+      "id": "honkai-star-rail-ht4dv8sbyftb",
+      "code": "HT4DV8SBYFTB",
+      "game": "honkai-star-rail",
+      "foundAt": "2026-12-11T22:28:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      }
+    },
+    {
+      "id": "honkai-star-rail-7slddqtszesf",
+      "code": "7SLDDQTSZESF",
+      "game": "honkai-star-rail",
+      "foundAt": "2026-12-11T22:28:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      }
+    },
+    {
+      "id": "honkai-star-rail-4a5du8bbhxt3",
+      "code": "4A5DU8BBHXT3",
+      "game": "honkai-star-rail",
+      "foundAt": "2026-12-11T22:28:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      }
+    },
+    {
+      "id": "honkai-star-rail-2026hyfxoxo",
+      "code": "2026HYFXOXO",
+      "game": "honkai-star-rail",
+      "foundAt": "2026-12-11T22:28:56Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "60 stellar jade"
+    },
     {
       "id": "genshin-impact-gs73xiabbb",
       "code": "GS73XIABBB",
