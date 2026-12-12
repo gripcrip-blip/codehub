@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-11T22:29:00Z",
+  "updatedAt": "2026-12-12T21:06:22Z",
   "codes": [
     {
       "id": "honkai-star-rail-redvelvetfr1",
@@ -53,6 +53,39 @@
         "url": "https://hoyo-codes.seria.moe/codes"
       },
       "reward": "60 stellar jade"
+    },
+    {
+      "id": "wuthering-waves-newfederation",
+      "code": "NEWFEDERATION",
+      "game": "wuthering-waves",
+      "foundAt": "2026-12-11T12:00:00Z",
+      "source": {
+        "name": "Fandom Wiki",
+        "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
+      },
+      "reward": "100 Astrite + 3 Premium Resonance Potion + 2 Advanced Revival Inhaler"
+    },
+    {
+      "id": "wuthering-waves-mechready",
+      "code": "MECHREADY",
+      "game": "wuthering-waves",
+      "foundAt": "2026-12-11T12:00:00Z",
+      "source": {
+        "name": "Fandom Wiki",
+        "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
+      },
+      "reward": "100 Astrite + 20 Premium Tuner + 5 Advanced Sealed Tube"
+    },
+    {
+      "id": "wuthering-waves-chapteroftheyear",
+      "code": "CHAPTEROFTHEYEAR",
+      "game": "wuthering-waves",
+      "foundAt": "2026-12-11T12:00:00Z",
+      "source": {
+        "name": "Fandom Wiki",
+        "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
+      },
+      "reward": "100 Astrite + 2 Premium Enclosure Tank III + 40000 Shell Credit"
     },
     {
       "id": "genshin-impact-gs73xiabbb",
@@ -2523,39 +2556,6 @@
         "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
       },
       "reward": "100 Astrite + 3 Advanced Energy Core + 2 Medium Nutrient Block"
-    },
-    {
-      "id": "wuthering-waves-shadowofglory",
-      "code": "SHADOWOFGLORY",
-      "game": "wuthering-waves",
-      "foundAt": "2025-05-30T12:00:00Z",
-      "source": {
-        "name": "Fandom Wiki",
-        "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
-      },
-      "reward": "100 Astrite + 4 Premium Resonance Potion + 5 Advanced Energy Core"
-    },
-    {
-      "id": "wuthering-waves-flamesofheart",
-      "code": "FLAMESOFHEART",
-      "game": "wuthering-waves",
-      "foundAt": "2025-05-30T12:00:00Z",
-      "source": {
-        "name": "Fandom Wiki",
-        "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
-      },
-      "reward": "100 Astrite + 2 Forgery Premium Supply + 40000 Shell Credit"
-    },
-    {
-      "id": "wuthering-waves-agonison",
-      "code": "AGONISON",
-      "game": "wuthering-waves",
-      "foundAt": "2025-05-30T12:00:00Z",
-      "source": {
-        "name": "Fandom Wiki",
-        "url": "https://wutheringwaves.fandom.com/wiki/Redemption_Code"
-      },
-      "reward": "100 Astrite + 1 Weekly Challenge Supply Pack + 2 Advanced Sealed Tube"
     },
     {
       "id": "afk-journey-markijourney",
