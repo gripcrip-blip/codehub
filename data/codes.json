@@ -1,7 +1,39 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-12T21:06:22Z",
+  "updatedAt": "2026-12-16T16:21:05Z",
   "codes": [
+    {
+      "id": "genshin-impact-ulbbs93q1i7r",
+      "code": "ULBBS93Q1I7R",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-16T16:21:00Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      }
+    },
+    {
+      "id": "genshin-impact-tsaritsascalltoarms",
+      "code": "TSARITSASCALLTOARMS",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-16T16:21:00Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "40 Primogem + 20000 Mora + 3 Hero's Wit"
+    },
+    {
+      "id": "genshin-impact-amongsnezhnaya",
+      "code": "AMONGSNEZHNAYA",
+      "game": "genshin-impact",
+      "foundAt": "2026-12-16T16:21:00Z",
+      "source": {
+        "name": "hoyo-codes",
+        "url": "https://hoyo-codes.seria.moe/codes"
+      },
+      "reward": "20000 Mora + 3 Hero's Wit + Rimecurrant Ice Cream + Mint Jelly"
+    },
     {
       "id": "honkai-star-rail-redvelvetfr1",
       "code": "REDVELVETFR1",
@@ -2149,39 +2181,6 @@
         "name": "hoyo-codes",
         "url": "https://hoyo-codes.seria.moe/codes"
       }
-    },
-    {
-      "id": "genshin-impact-mysnezhnayacareer",
-      "code": "MYSNEZHNAYACAREER",
-      "game": "genshin-impact",
-      "foundAt": "2026-08-31T07:24:46Z",
-      "source": {
-        "name": "hoyo-codes",
-        "url": "https://hoyo-codes.seria.moe/codes"
-      },
-      "reward": "160 Primogem + 20000 Mora + 3 Hero's Wit"
-    },
-    {
-      "id": "genshin-impact-legediljksgm",
-      "code": "LEGEDILJKSGM",
-      "game": "genshin-impact",
-      "foundAt": "2026-08-31T07:24:46Z",
-      "source": {
-        "name": "hoyo-codes",
-        "url": "https://hoyo-codes.seria.moe/codes"
-      },
-      "reward": "60 Primogem + 5 Adventurer's Experience"
-    },
-    {
-      "id": "genshin-impact-2bj64qrz7rt8",
-      "code": "2BJ64QRZ7RT8",
-      "game": "genshin-impact",
-      "foundAt": "2026-08-31T07:24:46Z",
-      "source": {
-        "name": "hoyo-codes",
-        "url": "https://hoyo-codes.seria.moe/codes"
-      },
-      "reward": "60 Primogem + 5 Adventurer's Experience"
     },
     {
       "id": "wuthering-waves-theanswer",
