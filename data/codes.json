@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-16T16:21:05Z",
+  "updatedAt": "2026-12-18T11:39:35Z",
   "codes": [
     {
       "id": "genshin-impact-ulbbs93q1i7r",
@@ -204,7 +204,8 @@
       "source": {
         "name": "hoyo-codes",
         "url": "https://hoyo-codes.seria.moe/codes"
-      }
+      },
+      "reward": "50 stellar jade and 10k credits"
     },
     {
       "id": "zenless-zone-zero-3bringer1202",
