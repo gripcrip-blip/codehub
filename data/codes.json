@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updatedAt": "2026-12-18T11:39:35Z",
+  "updatedAt": "2026-12-19T11:05:25Z",
   "codes": [
     {
       "id": "genshin-impact-ulbbs93q1i7r",
@@ -10,7 +10,8 @@
       "source": {
         "name": "hoyo-codes",
         "url": "https://hoyo-codes.seria.moe/codes"
-      }
+      },
+      "reward": "10000 Mora + 10 Adventurer's Experience + 5 Fine Enhancement Ore + 5 Stir-Fried Fish Noodles + 5 Jueyun Chili Chicken"
     },
     {
       "id": "genshin-impact-tsaritsascalltoarms",
